@@ -92,6 +92,13 @@ const greenScreenSkills = [
   "Sound-led cuts",
 ];
 
+const gamingEditSkills = [
+  "Pop captions",
+  "Zoom cuts",
+  "Facecam",
+  "Visual FX",
+];
+
 // EDIT YOUR ABOUT SOFTWARE HERE
 const aboutTools = [
   {
@@ -363,6 +370,38 @@ export default function Home() {
                 >
                   <source
                     src={assetPath("/portfolio/green-screen-edit.mp4")}
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+            </article>
+
+            <article className="video-case">
+              <div className="video-case-copy">
+                <p className="eyebrow">Video Project 03</p>
+                <h3>Gaming video, built to hook.</h3>
+                <p>
+                  Fast cuts, bold captions and effects that keep viewers
+                  watching.
+                </p>
+                <div className="pill-row">
+                  {gamingEditSkills.map((skill) => (
+                    <span key={skill}>{skill}</span>
+                  ))}
+                </div>
+              </div>
+              <div className="landscape-video-wrap">
+                <span className="play-tag landscape-tag">PLAY / 03</span>
+                <video
+                  className="landscape-video"
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={assetPath("/portfolio/gaming-edit-poster.jpg")}
+                  aria-label="Gaming commentary editing sample by Aditya Kumar"
+                >
+                  <source
+                    src={assetPath("/portfolio/gaming-edit.mp4")}
                     type="video/mp4"
                   />
                 </video>
